@@ -1,0 +1,9 @@
+{
+  "name": "cabbage-price-tracker",
+  "version": "1.0.0",
+  "description": "高麗菜物價觀測站：Express + SQLite 物價追蹤網站",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "sqlite3": "^5.1.7" }
+}

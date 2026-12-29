@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>高麗菜物價觀測站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>高麗菜物價觀測站</h1>
+    <p>記錄高麗菜每公斤批發價，用自己的數據看物價變化。</p>
+  </header>
+
+  <section>
+    <h2>新增價格</h2>
+    <form id="price_form">
+      <label>日期 <input type="date" id="date" required></label>
+      <label>商品名稱 <input type="text" id="item" value="高麗菜" required></label>
+      <label>價格（元/公斤） <input type="number" id="price" step="0.1" min="0" required></label>
+      <button type="submit">新增</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <section>
+    <h2>價格紀錄</h2>
+    <form id="search_form">
+      <label>商品關鍵字 <input type="text" id="q" placeholder="例如：高麗菜"></label>
+      <label>從 <input type="date" id="from"></label>
+      <label>到 <input type="date" id="to"></label>
+      <button type="submit">查詢</button>
+      <button type="button" id="reset">全部</button>
+    </form>
+    <p id="summary"></p>
+    <table>
+      <thead><tr><th>日期</th><th>商品</th><th>價格（元/公斤）</th><th>和前一筆比</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
